@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Catálogo de Carros</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            color: #333;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background-color: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            font-size: 2.5em;
+            padding-bottom: 10px;
+        }
+        h2 {
+            color:rgb(77, 52, 219);
+            font-size: 1.8em;
+            margin-top: 30px;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .carro-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        .carro-item {
+            background-color: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+            padding: 20px;
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .carro-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.1);
+        }
+        .carro-item h3 {
+            color: #2c3e50;
+            font-size: 1.5em;
+            margin-top: 0;
+            margin-bottom: 10px;
+            border-bottom: 1px dashed #cccccc;
+            padding-bottom: 8px;
+        }
+        .carro-item p {
+            margin: 5px 0;
+            font-size: 0.95em;
+            line-height: 1.4;
+        }
+        .carro-item strong {
+            color: #34495e;
+        }
+        .carro-item .preco {
+            font-size: 1.4em;
+            color:rgb(60, 231, 69);
+            font-weight: bold;
+            text-align: right;
+            margin-top: 15px;
+            padding-top: 10px;
+            border-top: 1px solid #eee;
+        }
+        .carro-item img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            margin-bottom: 15px;
+            object-fit: cover;
+            max-height: 200px;
+        }
+        .no-results {
+            text-align: center;
+            font-size: 1.2em;
+            color: #777;
+            padding: 40px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Catálogo de Veículos</h1>
+        <h2>Todos os Carros</h2>
+        
+            <div class="carro-grid">
+                
+                    <div class="carro-item">
+                        <div>
+                            <img src="https://www.webmotors.com.br/imagens/prod/347852/RENAULT_SANDERO_1.0_12V_SCE_FLEX_GT_LINE_MANUAL_34785213115320219.png" alt="Renault Sandero"> 
+                            <h3>Renault Sandero</h3>
+                            <p><strong>ID:</strong> 1</p>
+                            <p><strong>Ano:</strong> 2010</p>
+                            <p><strong>Cor:</strong> Branco</p>
+                        </div>
+                        <div class="preco">R$ 48500.00</div>
+                    </div>
+                
+            </div>
+        
+    </div>
+</body>
+</html>

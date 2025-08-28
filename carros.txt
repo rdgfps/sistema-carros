@@ -1,0 +1,1 @@
+[{"id":1,"marca":"Renault","modelo":"Sandero","ano":2010,"cor":"Branco","preco":48500,"foto":"https://www.webmotors.com.br/imagens/prod/347852/RENAULT_SANDERO_1.0_12V_SCE_FLEX_GT_LINE_MANUAL_34785213115320219.png"}]
